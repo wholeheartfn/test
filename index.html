@@ -18977,6 +18977,42 @@
         if (LOCAL_STORAGE.getLocalStorage('IS_AUTO_LOGOUT')) LOCAL_STORAGE.deleteLocalStorage('IS_AUTO_LOGOUT');
 
     </script>
+
+    <!-- Sky Fighter 게임 바로가기 -->
+    <a href="game.html" id="gameLinkBtn" style="
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        z-index: 99999;
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #1a1a3e, #2a2a6e);
+        border: 2px solid #4488ff;
+        box-shadow: 0 4px 20px rgba(68, 136, 255, 0.4), 0 0 40px rgba(68, 136, 255, 0.15);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        animation: gameBtnPulse 2s infinite;
+    " onmouseover="this.style.transform='scale(1.15)'; this.style.boxShadow='0 6px 30px rgba(68,136,255,0.6), 0 0 60px rgba(68,136,255,0.25)'"
+       onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 20px rgba(68,136,255,0.4), 0 0 40px rgba(68,136,255,0.15)'">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M16 4L12 18L10 22L16 20L22 22L20 18L16 4Z" fill="#4488ff" stroke="#88bbff" stroke-width="1"/>
+            <path d="M10 14L4 20L6 22L12 18Z" fill="#3366cc"/>
+            <path d="M22 14L28 20L26 22L20 18Z" fill="#3366cc"/>
+            <path d="M14 22L16 28L18 22Z" fill="#ff8800"/>
+            <path d="M15 22L16 26L17 22Z" fill="#ffcc00"/>
+        </svg>
+    </a>
+    <style>
+        @keyframes gameBtnPulse {
+            0%, 100% { box-shadow: 0 4px 20px rgba(68,136,255,0.4), 0 0 40px rgba(68,136,255,0.15); }
+            50% { box-shadow: 0 4px 25px rgba(68,136,255,0.6), 0 0 50px rgba(68,136,255,0.25); }
+        }
+    </style>
 </body>
 
 </html>
